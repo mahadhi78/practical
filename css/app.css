@@ -1,0 +1,155 @@
+/* General page styling */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f2f6fc;
+    margin: 0;
+    padding: 0;
+}
+
+/* Center login container */
+.login-container {
+    width: 100%;
+    max-width: 400px;
+    margin: 80px auto;
+    padding: 40px 30px;
+    background-color: #ffffff;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+/* Form title */
+.login-container h2 {
+    text-align: center;
+    margin-bottom: 30px;
+    color: #333;
+}
+
+/* Form groups */
+.form-group {
+    margin-bottom: 20px;
+}
+
+/* Labels */
+.form-group label {
+    display: block;
+    margin-bottom: 6px;
+    color: #555;
+    font-weight: 500;
+}
+
+/* Inputs */
+.form-group .form-control {
+    width: 100%;
+    padding: 10px 12px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 14px;
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.form-group input:focus {
+    border-color: #007BFF;
+    box-shadow: 0 0 4px rgba(0,123,255,0.3);
+    outline: none;
+}
+
+/* Checkbox */
+.form-group input[type="checkbox"] {
+    margin-right: 6px;
+}
+
+/* Submit button */
+.form-group button {
+    width: 100%;
+    padding: 12px;
+    background-color: #007BFF;
+    border: none;
+    color: #fff;
+    font-size: 16px;
+    font-weight: bold;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.form-group button:hover {
+    background-color: #0056b3;
+}
+
+/* Error messages */
+.text-red-600 {
+    color: #e74c3c;
+    font-size: 13px;
+    margin-top: 4px;
+    display: block;
+}
+
+/* Optional: small link styling (like forgot password) */
+.form-group a {
+    display: block;
+    margin-top: 8px;
+    text-decoration: none;
+    color: #007BFF;
+    font-size: 13px;
+}
+
+.form-group a:hover {
+    text-decoration: underline;
+}
+
+
+/* Header container */
+.header {
+    display: flex;            /* horizontal layout */
+    justify-content: space-between; /* space between logo and nav */
+    align-items: center;      /* vertically center items */
+    padding: 10px 20px;
+    background-color: #f5f5f5;
+    border-bottom: 1px solid #ddd;
+}
+
+/* Logo styling */
+.header .logo a {
+    text-decoration: none;
+    font-size: 24px;
+    font-weight: bold;
+    color: #333;
+}
+
+/* Navigation menu */
+.nav-menu ul {
+    display: flex;            /* horizontal list */
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.nav-menu li {
+    margin-left: 20px;        /* spacing between items */
+}
+
+/* Navigation links */
+.nav-menu a {
+    text-decoration: none;
+    color: #333;
+    font-weight: 500;
+    transition: color 0.2s;
+}
+
+.nav-menu a:hover {
+    color: #007BFF;           /* hover effect */
+}
+
+/* Logout button styling */
+.nav-menu form button {
+    background: none;
+    border: none;
+    color: #333;
+    cursor: pointer;
+    font-weight: 500;
+    transition: color 0.2s;
+}
+
+.nav-menu form button:hover {
+    color: #007BFF;
+}
