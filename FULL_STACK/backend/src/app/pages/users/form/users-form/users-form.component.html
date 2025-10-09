@@ -1,0 +1,26 @@
+<div [formGroup]="form">
+  <div>
+    <label>Full Name</label>
+    <input formControlName="name" />
+    <small *ngIf="form.get('name')?.invalid && form.get('name')?.touched">Invalid Name</small>
+  </div>
+
+  <div>
+    <label>Email</label>
+    <input formControlName="email" />
+    <small *ngIf="form.get('email')?.invalid && form.get('email')?.touched">Invalid Email</small>
+  </div>
+
+  <div>
+    <label>Role</label>
+    <select formControlName="role">
+      <option value="">Select role</option>
+      <option value="admin">Admin</option>
+      <option value="agent">Agent</option>
+      <option value="customer">Customer</option>
+    </select>
+    <small *ngIf="form.get('role')?.invalid && form.get('role')?.touched">Role required</small>
+  </div>
+
+  <button (click)="onSubmit()">Submit</button>
+</div>

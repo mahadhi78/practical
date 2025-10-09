@@ -1,0 +1,25 @@
+<div class="main-layout">
+
+  <!-- HEADER -->
+  <header class="header">
+    <div class="system-name">{{title}}</div>
+    <div class="time">{{ currentTime }}</div>
+    <button (click)="logout()">Logout</button>
+  </header>
+
+  <!-- NAVIGATION -->
+  <nav class="nav">
+    <ul>
+      <li *ngIf="userRole === 'admin'"><a routerLink="/users">Manage Users</a></li>
+      <li *ngIf="userRole === 'admin' || userRole === 'agent'"><a routerLink="/tickets">Tickets</a></li>
+      <li *ngIf="userRole === 'customer'"><a routerLink="/profile">Profile</a></li>
+      <!-- add more links based on roles -->
+    </ul>
+  </nav>
+
+  <!-- PAGE CONTENT -->
+  <main class="content">
+    <router-outlet></router-outlet>
+  </main>
+
+</div>

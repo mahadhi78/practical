@@ -1,0 +1,30 @@
+<div class="login-container">
+  <h2>Login</h2>
+
+  <form [formGroup]="loginForm" (ngSubmit)="onSubmit()">
+    <div>
+      <p class="error" *ngIf="errorMessage">{{ errorMessage }}</p>
+
+    </div>
+    <div class="form-group">
+      <label for="email">Email</label>
+      <input type="email" id="email" formControlName="email" placeholder="Enter your email" />
+      <small *ngIf="loginForm.get('email')?.touched && loginForm.get('email')?.invalid">Valid email required.</small>
+    </div>
+
+    <div class="form-group">
+      <label for="password">Password</label>
+      <input type="password" id="password" formControlName="password" placeholder="Enter password" />
+      <small *ngIf="loginForm.get('password')?.touched && loginForm.get('password')?.invalid">Minimum 6
+        characters.</small>
+    </div>
+
+    <button type="submit" [disabled]="loading">
+      {{ loading ? 'Logging in...' : 'Login' }}
+    </button>
+    <span>
+      Do not have an account?
+      <a [routerLink]="['/register']">Register here</a>
+    </span>
+  </form>
+</div>
